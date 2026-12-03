@@ -1,16 +1,36 @@
-## Hi there 👋
+ I'm Gyanu Thapa Magar 
 
-<!--
-**GyanuTM/GyanuTM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ PhD Researcher | Botany | Plant Ecology | Biodiversity Conservation
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a PhD researcher at the Central Department of Botany, Tribhuvan University, Nepal. My research focuses on understanding ecological patterns, biodiversity, and environmental interactions, particularly in Himalayan ecosystems.
+
+Research Interests
+
+- Plant Ecology and Biodiversity Conservation
+- Climate Change and Environmental Gradients
+- Plant Stress Ecology
+- Soil Biodiversity and Ecosystem Functioning
+- Metagenomics and Bioinformatics
+- Ecological Modelling and Statistical Analysis
+
+Technical Skills
+
+- R Programming and RStudio
+- Statistical Analysis and Ecological Modelling
+- Amplicon analysis
+- Bioinformatics 
+
+Research Projects
+- Invasion Biology
+
+Academic Highlights
+
+- PhD Researcher, Central Department of Botany, Tribhuvan University
+
+Collaboration
+
+I am interested in collaborating on research related to plant ecology, soil biodiversity, climate change, conservation biology, and ecological data analysis.
+
+ 
